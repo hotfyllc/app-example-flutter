@@ -21,6 +21,10 @@ Future<void> initHotfy() async {
     ),
   );
 
+  // Atribuição (Google gclid, Meta, UTMs) é capturada do Install Referrer e
+  // enviada pro CDP automaticamente no init (hotfy_sdk >= 2.1.0) — não precisa
+  // chamar captureAttribution. Os usuários já entram com a fonte certa.
+
   startAdPreload();
 }
 

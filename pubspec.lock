@@ -188,10 +188,10 @@ packages:
     dependency: "direct main"
     description:
       name: hotfy_sdk
-      sha256: "58d0213d5b481eeb029715418ee0c834f218109ab782f98a6d34d66c4cdc5ff9"
+      sha256: "830811d14ba8b7da22c8c23f9e3b0740a83c2e58447c69b51f74b8bf92405265"
       url: "https://pub.dev"
     source: hosted
-    version: "2.0.1"
+    version: "2.1.0"
   http:
     dependency: transitive
     description:
